@@ -49,5 +49,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BattleshipLightLibrary\BattleshipLightLibrary.csproj">
+      <Project>{0a18792c-dce8-4574-9d55-31731537a080}</Project>
+      <Name>BattleshipLightLibrary</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
